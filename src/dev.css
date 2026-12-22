@@ -1,0 +1,7 @@
+.dev-tools{position:fixed;bottom:12px;left:12px;z-index:15;background:#202630;border:1px solid #68778b;border-radius:5px;padding:9px;font-size:12px;max-height:85vh;overflow:auto}
+.dev-tools summary{cursor:pointer;font-weight:700;color:#ffad73}
+.dev-body{display:grid;gap:5px;padding-top:8px}
+.dev-body label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dev-body input,.dev-body select{width:145px;padding:4px}
+.dev-actions{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.dev-actions button{background:#303b48;color:white;border:1px solid #526074;border-radius:3px;padding:5px}

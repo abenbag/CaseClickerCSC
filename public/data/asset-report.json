@@ -1,0 +1,13 @@
+{
+  "source": "ByMykel/CSGO-API",
+  "generated": "2026-12-22T19:25:13.374Z",
+  "skinCount": 2246,
+  "caseCount": 42,
+  "optimizedImages": 5525,
+  "duplicateImages": 0,
+  "sourceBytes": 589113608,
+  "outputBytes": 83127138,
+  "missingSkinImages": 174,
+  "missingCaseImages": 0,
+  "missingKeyImages": 0
+}

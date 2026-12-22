@@ -1,0 +1,14 @@
+{
+  "currency": "virtual cents",
+  "base": {
+    "#4b69ff": 45,
+    "#8847ff": 180,
+    "#d32ce6": 850,
+    "#eb4b4b": 4200,
+    "#e4ae39": 18000
+  },
+  "defaultBase": 25,
+  "wearBase": 1.25,
+  "wearFactor": 0.65,
+  "stattrakFactor": 1.8
+}

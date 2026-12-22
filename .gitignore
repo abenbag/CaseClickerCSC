@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+.tools/
+.local/
+cs2-assets-main/
+*.log
+.vite/
+data-cache/

@@ -1,0 +1,25 @@
+{
+  "name": "case-clicker-reborn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "abenbag",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.ts",
+    "update-data": "node tools/prepare.mjs && node tools/update-prices.mjs",
+    "update-prices": "node tools/update-prices.mjs",
+    "assets": "node tools/prepare.mjs --local",
+    "audit": "node tools/audit.mjs",
+    "simulate": "node tools/simulate.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.34.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0"
+  }
+}
